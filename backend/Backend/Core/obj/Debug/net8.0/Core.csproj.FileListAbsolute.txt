@@ -1,0 +1,11 @@
+D:\Trong's Study\CodingReview\AuthConnect\backend\Backend\Core\bin\Debug\net8.0\Core.deps.json
+D:\Trong's Study\CodingReview\AuthConnect\backend\Backend\Core\bin\Debug\net8.0\Core.dll
+D:\Trong's Study\CodingReview\AuthConnect\backend\Backend\Core\bin\Debug\net8.0\Core.pdb
+D:\Trong's Study\CodingReview\AuthConnect\backend\Backend\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Trong's Study\CodingReview\AuthConnect\backend\Backend\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+D:\Trong's Study\CodingReview\AuthConnect\backend\Backend\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+D:\Trong's Study\CodingReview\AuthConnect\backend\Backend\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+D:\Trong's Study\CodingReview\AuthConnect\backend\Backend\Core\obj\Debug\net8.0\Core.dll
+D:\Trong's Study\CodingReview\AuthConnect\backend\Backend\Core\obj\Debug\net8.0\refint\Core.dll
+D:\Trong's Study\CodingReview\AuthConnect\backend\Backend\Core\obj\Debug\net8.0\Core.pdb
+D:\Trong's Study\CodingReview\AuthConnect\backend\Backend\Core\obj\Debug\net8.0\ref\Core.dll
